@@ -2,6 +2,8 @@
 
 A tiny, dependency-light [statusline](https://docs.claude.com/en/docs/claude-code/statusline) for [Claude Code](https://claude.com/claude-code): a colored bar showing how full your context window is, the exact token count, the session's lines changed, and the model — all on one line.
 
+![Claude Code context statusline shown in green, yellow, and red states](docs/statusline.svg)
+
 ```
 [████████████████████░░░░░░░░░░] 67%  668k/1.0M  +5742/-226  Opus 4.8
 ```
